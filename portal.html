@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>My coaching space — Alexandra Cranta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portal.css">
+</head>
+<body class="portal-page">
+  <div class="portal-shell">
+    <aside class="sidebar">
+      <a class="portal-brand" href="index.html"><span>AC</span><strong>Alexandra Cranta<small>Client space</small></strong></a>
+      <nav class="side-nav" aria-label="Client portal">
+        <button class="active" data-panel="overview"><i>⌂</i> Overview</button>
+        <button data-panel="calendar"><i>□</i> Appointments</button>
+        <button data-panel="programme"><i>◔</i> My programme</button>
+        <button data-panel="contracts"><i>◇</i> Contracts</button>
+        <button data-panel="notes"><i>≡</i> Shared notes</button>
+        <button data-panel="billing"><i>£</i> Billing</button>
+      </nav>
+      <div class="sidebar-help"><span>?</span><p><strong>Need a hand?</strong><br><a href="mailto:hello@alexandracranta.com">Contact Alexandra</a></p></div>
+      <button class="profile-chip" data-panel="profile"><span class="client-initials">JS</span><p><strong class="client-name">Jamie Smith</strong><small>View profile</small></p><i>›</i></button>
+    </aside>
+
+    <div class="portal-content">
+      <header class="mobile-portal-head"><button class="side-toggle" aria-label="Open menu">☰</button><a class="portal-brand" href="index.html"><span>AC</span><strong>Alexandra Cranta</strong></a><span class="client-initials">JS</span></header>
+      <div class="environment-banner"><strong>Interactive prototype</strong><span>Real authentication, calendar, signatures, email and Stripe are not connected yet.</span></div>
+
+      <main>
+        <section class="portal-panel active" id="overview">
+          <header class="panel-heading"><div><p class="portal-eyebrow">SATURDAY, 18 JULY</p><h1>Hello, <span class="client-first-name">Jamie</span>.</h1><p>Here’s a gentle overview of your coaching journey.</p></div><button class="secondary-action" data-go="calendar">Book a session <span>＋</span></button></header>
+          <div class="dashboard-grid">
+            <article class="next-session card"><div class="card-label"><span>NEXT SESSION</span><i class="status confirmed">Confirmed</i></div><div class="session-date"><strong>24</strong><span>JUL<br>2026</span></div><div class="session-info"><h2>Clarity consultation</h2><p>10:00–11:00 · Europe/London</p><p>Google Meet · Link available here</p></div><div class="card-actions"><button>Join call</button><button data-go="calendar">View details</button></div></article>
+            <article class="progress-card card"><div class="card-label"><span>YOUR PROGRAMME</span><i>6 months</i></div><div class="progress-ring" style="--progress:42"><span><strong>5</strong><small>of 12<br>sessions</small></span></div><div><h3>Foundation programme</h3><p>7 sessions remaining</p><div class="mini-progress"><i></i></div><small>Programme ends 14 December 2026</small></div><button class="card-link" data-go="programme">View programme →</button></article>
+            <article class="action-card card"><div class="card-label"><span>TO DO</span><i>1 item</i></div><div class="action-icon">◇</div><div><h3>Coaching agreement</h3><p>Please review and sign before your first paid session.</p></div><button class="primary-action" data-go="contracts">Review & sign <span>→</span></button></article>
+          </div>
+          <div class="lower-grid"><section><div class="section-title"><div><p class="portal-eyebrow">RECENTLY SHARED</p><h2>Notes from Alexandra</h2></div><button data-go="notes">View all →</button></div><article class="note-preview"><div class="note-date"><strong>10</strong><span>JUL</span></div><div><span>SESSION 05</span><h3>Making decisions from self-trust</h3><p>“Notice what changes when the question moves from ‘What should I do?’ to ‘What feels honest here?’...”</p></div><button data-go="notes">›</button></article></section><aside class="reflection-card"><span>WEEKLY REFLECTION</span><blockquote>“What would become possible if you trusted that you are not behind?”</blockquote><p>Take five quiet minutes with this question.</p></aside></div>
+        </section>
+
+        <section class="portal-panel" id="calendar">
+          <header class="panel-heading"><div><p class="portal-eyebrow">APPOINTMENTS</p><h1>Choose a time that works.</h1><p>Times are shown in your selected timezone.</p></div><label class="timezone">Timezone<select><option>Europe/London (BST)</option><option>Europe/Bucharest (EEST)</option><option>America/New_York (EDT)</option></select></label></header>
+          <div class="booking-layout">
+            <article class="booking-type card"><span class="free-pill">FREE · ONCE PER CLIENT</span><h2>Discovery call</h2><p class="duration">15 minutes · Google Meet</p><p>A relaxed first conversation to explore what brings you to coaching and whether working together feels right.</p><ul><li>No preparation needed</li><li>No payment required</li><li>Confirmation by email</li></ul><button class="primary-action choose-type" data-type="Discovery call" data-price="Free" data-duration="15 minutes">Find a time <span>→</span></button></article>
+            <article class="booking-type card locked"><span class="paid-pill">PAID CONSULTATION</span><h2>Planning consultation</h2><p class="duration">60 minutes · Google Meet</p><p>A focused session to clarify your goals and agree the right working programme with Alexandra.</p><ul><li>Available after your discovery call</li><li>Payment required in advance</li><li>Invoice and receipt by email</li></ul><button class="secondary-action choose-type" data-type="Planning consultation" data-price="£95" data-duration="60 minutes">Preview booking <span>→</span></button></article>
+          </div>
+          <section class="slot-picker card" hidden><div class="slot-head"><div><p class="portal-eyebrow">SELECT A TIME</p><h2 class="selected-type">Discovery call</h2></div><button class="plain-button close-picker">Close ×</button></div><div class="week-strip"><button>‹</button><button class="day active"><span>MON</span><strong>20</strong></button><button class="day"><span>TUE</span><strong>21</strong></button><button class="day"><span>WED</span><strong>22</strong></button><button class="day"><span>THU</span><strong>23</strong></button><button class="day"><span>FRI</span><strong>24</strong></button><button>›</button></div><div class="slots"><button>09:00</button><button>10:30</button><button>12:00</button><button>14:30</button><button>16:00</button></div><div class="booking-summary" hidden><div><span>YOUR SELECTION</span><strong class="summary-value"></strong><small class="summary-meta"></small></div><button class="primary-action confirm-booking">Continue <span>→</span></button></div><p class="booking-message" role="status"></p></section>
+        </section>
+
+        <section class="portal-panel" id="programme">
+          <header class="panel-heading"><div><p class="portal-eyebrow">MY PROGRAMME</p><h1>Your progress, at your pace.</h1><p>A practical overview—not a scorecard.</p></div></header>
+          <div class="programme-hero card"><div><span class="programme-tag">ACTIVE PROGRAMME</span><h2>Foundation programme</h2><p>14 June–14 December 2026</p></div><div class="programme-stat"><strong>5</strong><span>completed</span></div><div class="programme-stat"><strong>7</strong><span>remaining</span></div><div class="programme-stat"><strong>149</strong><span>days left</span></div></div>
+          <div class="timeline card"><h2>Programme timeline</h2><div class="timeline-track"><i style="width:42%"></i></div><div class="timeline-labels"><span>Started<br><strong>14 Jun</strong></span><span>Today<br><strong>18 Jul</strong></span><span>Completes<br><strong>14 Dec</strong></span></div><div class="milestones"><article class="done"><span>✓</span><div><strong>Discovery & direction</strong><p>Sessions 1–3 · Completed</p></div></article><article class="current"><span>2</span><div><strong>Building self-trust</strong><p>Sessions 4–8 · In progress</p></div></article><article><span>3</span><div><strong>Intentional action</strong><p>Sessions 9–12 · Ahead</p></div></article></div></div>
+        </section>
+
+        <section class="portal-panel" id="contracts">
+          <header class="panel-heading"><div><p class="portal-eyebrow">CONTRACTS</p><h1>Agreements, without the paperwork.</h1><p>Review your coaching terms and keep a copy for your records.</p></div></header>
+          <article class="contract-card card"><div class="document-icon">◇</div><div><span class="contract-status">SIGNATURE REQUIRED</span><h2>Personal coaching agreement</h2><p>Foundation programme · Issued 14 July 2026</p><small>Includes scope, fees, scheduling, confidentiality, cancellation rights and ending the agreement.</small></div><button class="primary-action open-contract">Review agreement <span>→</span></button></article>
+          <article class="contract-card card muted"><div class="document-icon">✓</div><div><span>ACCEPTED</span><h2>Privacy notice</h2><p>Version 1.0 · Accepted 14 June 2026</p></div><button class="secondary-action">Download PDF</button></article>
+          <dialog class="contract-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button><p class="portal-eyebrow">PERSONAL COACHING AGREEMENT</p><h2>Before we begin</h2><div class="contract-scroll"><h3>1. The coaching relationship</h3><p>Coaching is a collaborative, future-focused process. It is not psychotherapy, medical care, legal advice or financial advice.</p><h3>2. Sessions and fees</h3><p>Your programme details, session allowance, price and payment schedule will be confirmed before you agree to purchase.</p><h3>3. Rescheduling and cancellation</h3><p>This prototype wording must be replaced by solicitor-reviewed terms, including applicable consumer cancellation rights.</p><h3>4. Confidentiality and records</h3><p>Your information will be handled according to the privacy notice and applicable data-protection law.</p></div><label class="check-label"><input type="checkbox" id="contract-consent"><span>I confirm that I have read and agree to the coaching agreement.</span></label><label>Type your full name to sign<input id="signature-name" placeholder="Your full legal name"></label><button type="button" class="primary-action sign-contract">Sign agreement <span>→</span></button><p class="contract-message" role="status"></p></form></dialog>
+        </section>
+
+        <section class="portal-panel" id="notes">
+          <header class="panel-heading"><div><p class="portal-eyebrow">SHARED NOTES</p><h1>Your reflections and next steps.</h1><p>Only notes Alexandra intentionally shares with you appear here.</p></div></header>
+          <div class="privacy-callout"><span>◉</span><p><strong>Your private space</strong><br>These are shared coaching summaries, separate from Alexandra’s private professional records.</p></div>
+          <div class="notes-list"><article class="full-note card"><div class="note-date"><strong>10</strong><span>JUL</span></div><div><span>SESSION 05 · SHARED BY ALEXANDRA</span><h2>Making decisions from self-trust</h2><p>We explored the difference between seeking certainty and building trust in your ability to respond. This week, notice what changes when the question moves from “What should I do?” to “What feels honest here?”</p><h3>Before our next session</h3><ul><li>Write down one decision you have been postponing.</li><li>Notice whose approval you imagine needing.</li><li>Choose one small action that keeps the decision moving.</li></ul></div></article><article class="full-note card"><div class="note-date"><strong>26</strong><span>JUN</span></div><div><span>SESSION 04 · SHARED BY ALEXANDRA</span><h2>Creating space before responding</h2><p>A short reflection on the pause between an external expectation and your response to it.</p></div></article></div>
+        </section>
+
+        <section class="portal-panel" id="billing">
+          <header class="panel-heading"><div><p class="portal-eyebrow">BILLING</p><h1>Invoices and receipts.</h1><p>Payment documents will also be sent to your verified email address.</p></div></header>
+          <div class="billing-callout card"><div><span>£</span><div><strong>No payment details stored here</strong><p>Payments will be completed securely on Stripe’s hosted payment page.</p></div></div><i>Stripe integration planned</i></div>
+          <div class="invoice-table card"><div class="invoice-row header"><span>Invoice</span><span>Description</span><span>Date</span><span>Amount</span><span>Status</span><span></span></div><div class="invoice-row"><span>#AC-1002</span><span>Planning consultation</span><span>14 Jul 2026</span><span>£95.00</span><span><i class="status due">Payment due</i></span><button class="plain-button demo-payment">View & pay</button></div><div class="invoice-row"><span>#AC-1001</span><span>Foundation programme</span><span>14 Jun 2026</span><span>£600.00</span><span><i class="status confirmed">Paid</i></span><button class="plain-button">Receipt ↓</button></div></div>
+        </section>
+
+        <section class="portal-panel" id="profile"><header class="panel-heading"><div><p class="portal-eyebrow">ACCOUNT</p><h1>Your profile.</h1><p>Notifications and invoices are sent to your verified email.</p></div></header><form class="profile-form card"><div class="two-fields"><label>First name<input value="Jamie"></label><label>Last name<input value="Smith"></label></div><label>Email address<input type="email" value="jamie@example.com" disabled><small>Email verification will be required before this can be changed.</small></label><label>Timezone<select><option>Europe/London</option><option>Europe/Bucharest</option></select></label><div class="preference"><div><strong>Email notifications</strong><p>Appointments, shared notes, contracts and invoices</p></div><input type="checkbox" checked></div><button class="primary-action" type="button">Save changes <span>→</span></button></form></section>
+      </main>
+    </div>
+  </div>
+  <script src="portal.js"></script>
+</body>
+</html>

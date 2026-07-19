@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Client account — Alexandra Cranta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portal.css">
+</head>
+<body class="auth-page">
+  <header class="portal-header">
+    <a class="portal-brand" href="index.html"><span>AC</span><strong>Alexandra Cranta<small>Personal development coach</small></strong></a>
+    <a class="back-link" href="index.html">← Back to website</a>
+  </header>
+
+  <main class="auth-layout">
+    <section class="auth-story">
+      <p class="portal-eyebrow">YOUR PRIVATE CLIENT SPACE</p>
+      <h1>Everything for your journey, <em>in one calm place.</em></h1>
+      <p>Book sessions, view shared notes, sign your coaching agreement and keep track of your programme.</p>
+      <div class="auth-promise"><span>✦</span><p><strong>Your information matters.</strong><br>Your account will use verified email access and secure storage when the production integrations are connected.</p></div>
+    </section>
+
+    <section class="auth-card" aria-labelledby="auth-title">
+      <div class="demo-notice"><strong>Prototype mode</strong> — no real account is created yet.</div>
+      <div class="auth-tabs" role="tablist">
+        <button class="auth-tab active" type="button" data-auth-tab="login" role="tab">Log in</button>
+        <button class="auth-tab" type="button" data-auth-tab="signup" role="tab">Create account</button>
+      </div>
+
+      <form class="auth-form active" id="login-form" data-auth-panel="login">
+        <div><p class="portal-eyebrow">WELCOME BACK</p><h2 id="auth-title">Log in to your account</h2><p>Use the email address connected to your coaching account.</p></div>
+        <label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Password<span class="label-row"><button type="button" class="plain-button" data-forgot>Forgot password?</button></span><input type="password" name="password" autocomplete="current-password" minlength="8" required placeholder="Your password"></label>
+        <button class="primary-action" type="submit">Log in securely <span>→</span></button>
+        <p class="form-message" role="status"></p>
+      </form>
+
+      <form class="auth-form" id="signup-form" data-auth-panel="signup">
+        <div><p class="portal-eyebrow">LET’S BEGIN</p><h2>Create your account</h2><p>We’ll use this email for appointment, contract and invoice notifications.</p></div>
+        <div class="two-fields"><label>First name<input name="firstName" autocomplete="given-name" required placeholder="First name"></label><label>Last name<input name="lastName" autocomplete="family-name" required placeholder="Last name"></label></div>
+        <label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Password<input type="password" name="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"><small>Use 8+ characters with a number and a letter.</small></label>
+        <label class="check-label"><input type="checkbox" required><span>I have read the <a href="#">privacy notice</a> and understand how my account information will be used.</span></label>
+        <button class="primary-action" type="submit">Create account <span>→</span></button>
+        <p class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="portal.js"></script>
+</body>
+</html>
