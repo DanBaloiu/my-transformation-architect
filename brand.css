@@ -1,0 +1,38 @@
+.brand-logo,
+.portal-logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  background: #222;
+}
+
+.footer-brand .brand-logo {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+
+.sidebar .portal-logo {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.about-brand-art .portrait-crop {
+  background: #1d1d1d;
+}
+
+.about-brand-art .portrait-crop img {
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+
+@media (max-width: 600px) {
+  .brand-logo,
+  .portal-logo {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+}

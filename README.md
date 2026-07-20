@@ -27,5 +27,6 @@ Do not collect real client information with this version. See `docs/production-f
 ## Customise
 
 - Replace the fictional name and contact details in `index.html`.
-- Alexandra's portrait is stored at `assets/alexandra-cranta.jpeg` and used in the hero and biography sections.
+- Alexandra's high-resolution portrait is stored at `assets/alexandra-cranta-hq.png` and used in the homepage hero. The biography section uses the separate `assets/transformation-architect-about.png` brand artwork.
+- Alexandra's supplied brand artwork is stored at `assets/logo-alexandra.png` and used in all brand marks and as the favicon.
 - Connect the contact form to the chosen transactional email or CRM service.
